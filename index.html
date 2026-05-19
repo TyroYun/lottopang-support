@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로또 팡 - 고객 지원</title>
+    <meta name="description" content="로또 팡 - 통계 기반 스마트 번호 생성기. 고객 지원 및 자주 묻는 질문.">
+    <style>
+        :root {
+            --brand: #7c4dff;
+            --brand-dark: #5e35b1;
+            --bg: #fafafa;
+            --card: #ffffff;
+            --text: #1a1a2e;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, sans-serif;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 24px;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+        }
+        header {
+            text-align: center;
+            padding: 32px 0 24px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 32px;
+        }
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            background: linear-gradient(135deg, #1B1B2F, #162447);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: #fff;
+            margin-bottom: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        }
+        h1 {
+            font-size: 28px;
+            margin: 8px 0 4px;
+        }
+        .tagline {
+            color: var(--muted);
+            font-size: 15px;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--brand-dark);
+            margin: 32px 0 12px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+        .faq-q {
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+        .faq-a {
+            color: var(--muted);
+            margin: 0;
+        }
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .contact-row:last-child { border-bottom: none; }
+        .label {
+            color: var(--muted);
+            min-width: 80px;
+            font-size: 14px;
+        }
+        .value {
+            font-weight: 500;
+        }
+        a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding: 32px 0 16px;
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--brand);
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: 500;
+            margin-top: 8px;
+        }
+        .btn:hover {
+            background: var(--brand-dark);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="app-icon">🎱</div>
+        <h1>로또 팡</h1>
+        <p class="tagline">통계 기반 스마트 번호 생성기</p>
+    </header>
+
+    <h2>📮 문의 및 지원</h2>
+    <div class="card">
+        <div class="contact-row">
+            <span class="label">이메일</span>
+            <span class="value"><a href="mailto:cne.partners83@gmail.com">cne.partners83@gmail.com</a></span>
+        </div>
+        <div class="contact-row">
+            <span class="label">개발자</span>
+            <span class="value">Vibe_Dev_T</span>
+        </div>
+        <div class="contact-row">
+            <span class="label">응답 시간</span>
+            <span class="value">평일 기준 1~2일 이내</span>
+        </div>
+    </div>
+
+    <h2>❓ 자주 묻는 질문</h2>
+
+    <div class="card">
+        <div class="faq-q">Q. 앱이 로또 당첨을 보장하나요?</div>
+        <p class="faq-a">아니요. 본 앱은 과거 당첨 데이터의 통계를 기반으로 한 <strong>참고용 번호 생성 도구</strong>입니다. 로또 당첨은 무작위 추첨이며, 어떤 도구도 당첨을 보장할 수 없습니다.</p>
+    </div>
+
+    <div class="card">
+        <div class="faq-q">Q. 최신 회차 데이터는 어떻게 업데이트되나요?</div>
+        <p class="faq-a">앱을 실행하면 백그라운드에서 자동으로 최신 데이터를 가져옵니다. 인터넷 연결이 필요합니다.</p>
+    </div>
+
+    <div class="card">
+        <div class="faq-q">Q. 개인정보를 수집하나요?</div>
+        <p class="faq-a">수집하지 않습니다. 회원가입·로그인 기능이 없으며, 광고 식별자(IDFA)나 어떠한 개인 식별 정보도 수집·전송하지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해주세요.</p>
+    </div>
+
+    <div class="card">
+        <div class="faq-q">Q. 통계 기반 필터는 어떻게 작동하나요?</div>
+        <p class="faq-a">전체 또는 최근 N회차의 출현 빈도를 분석하여 가중치를 적용합니다. 고빈도/저빈도/가중랜덤 모드를 선택할 수 있으며, 홀짝 비율·고저 비율·연속 번호 제한 등 추가 필터를 결합할 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+        <div class="faq-q">Q. 앱이 작동하지 않거나 오류가 발생합니다.</div>
+        <p class="faq-a">앱을 완전히 종료한 후 다시 실행해주세요. 문제가 지속되면 사용 중인 iOS 버전, iPhone 모델, 발생 상황을 위 이메일로 알려주시면 신속히 조치하겠습니다.</p>
+    </div>
+
+    <h2>🔗 바로가기</h2>
+    <div class="card">
+        <a href="privacy.html" class="btn">개인정보처리방침</a>
+    </div>
+
+    <footer>
+        © 2026 Vibe_Dev_T · 로또 팡 (iOS · Android)
+    </footer>
+</body>
+</html>
